@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FileSanitizer.Api/FileSanitizer.Api.csproj" />
+  <Project Path="FileSanitizer.Tests/FileSanitizer.Tests.csproj" />
+</Solution>
